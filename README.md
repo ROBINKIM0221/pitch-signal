@@ -2,7 +2,7 @@
 
 Early-warning signals for pitcher arm-injury risk — from MLB pitch tracking to Korean high-school scoresheets.
 
-**Paper:** *One Step Past the Box Score: Pitcher-Safety Signals the Official Record Leaves Out, from Korean High School Scoresheets to Statcast* — accepted (conditional), Wharton Sports Analytics Research Journal, Fall 2026
+**Paper:** [*One Step Past the Box Score: Pitcher-Safety Signals the Official Record Leaves Out, from Korean High School Scoresheets to Statcast*](https://wsb.wharton.upenn.edu/one-step-past-the-box-score-pitcher-safety-signals-the-official-record-leaves-out-from-korean-high-school-scoresheets-to-statcast/), published in the Wharton Sports Analytics Research Journal, Fall 2026
 **Dashboard:** https://robinkim0221.github.io/pitch-signal/
 **Author:** HyeongJun Kim (UNIST) · robin1967@unist.ac.kr
 
